@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya's eShop | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">Aditya's <span>eShop</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="login-btn" id="loginBtn"><i class="fa fa-user"></i> Login</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Aditya's eShop</h1>
+    <p>Find the best deals on gadgets, tech & accessories</p>
+    <a href="shop.html"><button class="shop-now">Shop Now</button></a>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="home-products">
+    <h2>Featured Products</h2>
+    <div class="product-container" id="home-product-list">
+      <!-- Products injected by JS -->
+    </div>
+    <div class="see-more">
+      <a href="shop.html"><button>See All Products</button></a>
+    </div>
+  </section>
+
+  <!-- Deals Section -->
+  <section class="deals-section">
+    <h2>Deals of the Day</h2>
+    <div class="product-container" id="deals-list">
+      <!-- Deals injected by JS -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Aditya's eShop | Designed with ❤️ by Aditya Yadav</p>
+  </footer>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
